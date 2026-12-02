@@ -21,13 +21,44 @@
 
 ### 🛠️ Tech Stack
 
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/tech-stack-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/tech-stack-light.svg" />
-    <img alt="Tech Stack — Languages: Python, JavaScript, TypeScript, Java, SQL, Bash · Databases: PostgreSQL, MongoDB · Frameworks: Angular, Django, FastAPI, Spring Boot · Tools & DevOps: Linux, Docker, Podman, Git" src="./assets/tech-stack-light.svg" width="100%" />
-  </picture>
-</div>
+<table>
+  <tr>
+    <td><strong>Languages</strong></td>
+    <td>
+      <kbd>&nbsp;<img src="https://cdn.simpleicons.org/python/3776AB" width="13" height="13" alt="" />&nbsp;Python&nbsp;</kbd>
+      <kbd>&nbsp;<img src="https://cdn.simpleicons.org/javascript/D4A017" width="13" height="13" alt="" />&nbsp;JavaScript&nbsp;</kbd>
+      <kbd>&nbsp;<img src="https://cdn.simpleicons.org/typescript/3178C6" width="13" height="13" alt="" />&nbsp;TypeScript&nbsp;</kbd>
+      <kbd>&nbsp;<img src="https://cdn.simpleicons.org/openjdk/E76F00" width="13" height="13" alt="" />&nbsp;Java&nbsp;</kbd>
+      <kbd>&nbsp;<img src="https://api.iconify.design/lucide/database.svg?color=%233584e4" width="13" height="13" alt="" />&nbsp;SQL&nbsp;</kbd>
+      <kbd>&nbsp;<img src="https://cdn.simpleicons.org/gnubash/4EAA25" width="13" height="13" alt="" />&nbsp;Bash&nbsp;</kbd>
+    </td>
+  </tr>
+  <tr>
+    <td><strong>Frameworks</strong></td>
+    <td>
+      <kbd>&nbsp;<img src="https://cdn.simpleicons.org/angular/DD0031" width="13" height="13" alt="" />&nbsp;Angular&nbsp;</kbd>
+      <kbd>&nbsp;<img src="https://cdn.simpleicons.org/django/2BA977" width="13" height="13" alt="" />&nbsp;Django&nbsp;</kbd>
+      <kbd>&nbsp;<img src="https://cdn.simpleicons.org/fastapi/009688" width="13" height="13" alt="" />&nbsp;FastAPI&nbsp;</kbd>
+      <kbd>&nbsp;<img src="https://cdn.simpleicons.org/springboot/6DB33F" width="13" height="13" alt="" />&nbsp;Spring Boot&nbsp;</kbd>
+    </td>
+  </tr>
+  <tr>
+    <td><strong>Databases</strong></td>
+    <td>
+      <kbd>&nbsp;<img src="https://cdn.simpleicons.org/postgresql/4169E1" width="13" height="13" alt="" />&nbsp;PostgreSQL&nbsp;</kbd>
+      <kbd>&nbsp;<img src="https://cdn.simpleicons.org/mongodb/47A248" width="13" height="13" alt="" />&nbsp;MongoDB&nbsp;</kbd>
+    </td>
+  </tr>
+  <tr>
+    <td><strong>Tools &amp; DevOps</strong></td>
+    <td>
+      <kbd>&nbsp;<img src="https://cdn.simpleicons.org/linux/E5A50A" width="13" height="13" alt="" />&nbsp;Linux&nbsp;</kbd>
+      <kbd>&nbsp;<img src="https://cdn.simpleicons.org/docker/2496ED" width="13" height="13" alt="" />&nbsp;Docker&nbsp;</kbd>
+      <kbd>&nbsp;<img src="https://cdn.simpleicons.org/podman/892CA0" width="13" height="13" alt="" />&nbsp;Podman&nbsp;</kbd>
+      <kbd>&nbsp;<img src="https://cdn.simpleicons.org/git/F05032" width="13" height="13" alt="" />&nbsp;Git&nbsp;</kbd>
+    </td>
+  </tr>
+</table>
 
 ---
 
