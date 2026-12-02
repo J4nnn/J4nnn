@@ -21,33 +21,13 @@
 
 ### 🛠️ Tech Stack
 
-**Languages**
-
-![Python](https://img.shields.io/badge/Python-1c71d8?style=flat&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-1c71d8?style=flat&logo=javascript&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-1c71d8?style=flat&logo=typescript&logoColor=white)
-![Java](https://img.shields.io/badge/Java-1c71d8?style=flat&logo=openjdk&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-1c71d8?style=flat&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZmZmZmZmIiBzdHJva2Utd2lkdGg9IjIuMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48ZWxsaXBzZSBjeD0iMTIiIGN5PSI2IiByeD0iNyIgcnk9IjMiLz48cGF0aCBkPSJNNSA2djZjMCAxLjY2IDMuMTMgMyA3IDNzNy0xLjM0IDctM1Y2Ii8%2BPHBhdGggZD0iTTUgMTJ2NmMwIDEuNjYgMy4xMyAzIDcgM3M3LTEuMzQgNy0zdi02Ii8%2BPC9zdmc%2B)
-![Bash](https://img.shields.io/badge/Bash-1c71d8?style=flat&logo=gnubash&logoColor=white)
-
-**Frameworks**
-
-![Angular](https://img.shields.io/badge/Angular-813d9c?style=flat&logo=angular&logoColor=white)
-![Django](https://img.shields.io/badge/Django-813d9c?style=flat&logo=django&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-813d9c?style=flat&logo=fastapi&logoColor=white)
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-813d9c?style=flat&logo=springboot&logoColor=white)
-
-**Databases**
-
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-208a59?style=flat&logo=postgresql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-208a59?style=flat&logo=mongodb&logoColor=white)
-
-**Tools & DevOps**
-
-![Linux](https://img.shields.io/badge/Linux-c64600?style=flat&logo=linux&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-c64600?style=flat&logo=docker&logoColor=white)
-![Podman](https://img.shields.io/badge/Podman-c64600?style=flat&logo=podman&logoColor=white)
-![Git](https://img.shields.io/badge/Git-c64600?style=flat&logo=git&logoColor=white)
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/tech-stack-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/tech-stack-light.svg" />
+    <img alt="Tech Stack — Languages: Python, JavaScript, TypeScript, Java, SQL, Bash · Databases: PostgreSQL, MongoDB · Frameworks: Angular, Django, FastAPI, Spring Boot · Tools & DevOps: Linux, Docker, Podman, Git" src="./assets/tech-stack-light.svg" width="100%" />
+  </picture>
+</div>
 
 ---
 
